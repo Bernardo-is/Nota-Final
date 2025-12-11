@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f2ea;
+}
+
+.team {
+    width: 100%;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.subtitulo {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.team h1 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #2f3e2f;
+}
+
+.cards {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    width: 30%;
+    float: left;
+    margin: 1.66%;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin-top: 15px;
+    color: #333;
+}
+
+.card p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.clear {
+    clear: both;
+}
+
+.botao {
+    margin-top: 40px;
+}
+
+.botao a {
+    background-color: #ff6a2a;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
